@@ -1,0 +1,47 @@
+[
+  {
+    "id": "P001",
+    "code_barre": "6001234567890",
+    "nom": "Riz Parfumé 5kg",
+    "categorie": "Alimentation",
+    "prix_ht": 8500,
+    "stock": 120,
+    "unite": "sac"
+  },
+  {
+    "id": "P002",
+    "code_barre": "6009876543210",
+    "nom": "Huile Végétale 1L",
+    "categorie": "Alimentation",
+    "prix_ht": 3200,
+    "stock": 85,
+    "unite": "bouteille"
+  },
+  {
+    "id": "P003",
+    "code_barre": "6005551234567",
+    "nom": "Savon Palmolive",
+    "categorie": "Hygiène",
+    "prix_ht": 950,
+    "stock": 200,
+    "unite": "pièce"
+  },
+  {
+    "id": "P004",
+    "code_barre": "6007778889990",
+    "nom": "Sucre Blanc 1kg",
+    "categorie": "Alimentation",
+    "prix_ht": 2100,
+    "stock": 60,
+    "unite": "paquet"
+  },
+  {
+    "id": "P005",
+    "code_barre": "6003334445556",
+    "nom": "Eau Minérale 1.5L",
+    "categorie": "Boissons",
+    "prix_ht": 1200,
+    "stock": 300,
+    "unite": "bouteille"
+  }
+]
